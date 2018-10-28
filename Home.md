@@ -1,4 +1,4 @@
-# MFAssignR V0.0.2 Includes the changes:
+# MFAssignR V0.0.2 includes the changes/improvements:
 
 * Positive odd electron formula assignment (POEx) now works.
 * Negative odd electron formula assignment (NOEx) has been implemented.
