@@ -1,8 +1,9 @@
+# MFAssignR V0.0.2 Includes the changes:
+
+* Positive odd electron formula assignment (POEx) now works.
+* Negative odd electron formula assignment (NOEx) has been implemented.
+* Fluorine (Flx) has been added as another possible heteroatom for assignment.
+
 # Known Issues
-
-## MFAssign functions
-(1) Positive mode odd electron assignment (POEx) 
-- Repaired as of 10/25/2018 (v 0.0.2)
-
-(2) Only singly charged compounds can be assigned.
+* Only singly charged compounds can be assigned.
 
